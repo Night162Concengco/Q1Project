@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q1 Skills Test</title>
+  <style>
+    body {
+      background-color: #E6E6FA; 
+      font-family: Arial, sans-serif;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background-color: #D8D8F0;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .title {
+      text-align: center;
+      font-size: 28px;
+      color: #800080;
+      margin-bottom: 10px;
+    }
+
+    .about {
+      text-align: center;
+      font-size: 14px;
+      color: #800080;
+      margin-bottom: 20px;
+    }
+
+    img {
+      display: block;
+      width: 60%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+
+    .form-group {
+      margin-bottom: 30px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      color: #800080;
+      margin-bottom: 15px;
+      margin-top: 30px;
+    }
+
+    .about-description {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .about-links {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .about-links a {
+      margin: 0 20px; 
+      color: #1e90ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .about-links a:hover {
+      text-decoration: underline;
+    }
+
+    .work-item {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 6px;
+    }
+
+    button {
+      padding: 12px 20px;
+      background-color: #1e90ff;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #187bcd;
+    }
+    
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="title">Hello, I'm Diego</div>
+    <div class="about">My Personal SlamBook</div>
+
+    <img src="file:///Users/diego/Downloads/Wht.png" alt="My Image">
+
+    <!-- About Me Section -->
+    <div class="form-group">
+      <div class="section-title">About Me</div>
+      <div class="about-description">
+        I'm Diego and I like playing video games and collecting things.
+      </div>
+
+      <div class="about-links">
+        <a href="https://play.google.com/store/apps/details?id=com.pro.onlinegames&hl=en">Games</a>
+        <a href="https://www.ebsco.com/research-starters/visual-arts/figurine-collecting">Figure Collecting</a>
+      </div>
+    </div>
+
+    <!-- My Works -->
+    <div class="form-group">
+      <div class="section-title">My Works:</div>
+
+      <div class="work-item">
+        <div>Q1 Skills Test</div>
+      <img src="file:///Users/diego/Documents/tl.png">
+      </div>
+
+      <div class="work-item">
+        <div>Q1 SeatWork</div>
+        <img src="file:///Users/diego/Desktop/hm.jpg" alt="Q1 Seatwork">
+      </div>
+    </div>
+
+    <!-- Portfolio Rating -->
+    <div class="form-group">
+      <label>Rate my portfolio:</label>
+
+      <input type="checkbox" id="ok" name="rate" value="ok">
+      <label for="ok">ok</label>
+
+      <input type="checkbox" id="bad" name="rate" value="bad">
+      <label for="bad">bad</label>
+
+      <input type="checkbox" id="verybad" name="rate" value="very bad">
+      <label for="verybad">very bad</label>
+    </div>
+
+
+    <!-- Contact Me -->
+    <label for = "Name">Your Name:</label>
+
+<br>
+<textarea id = "Name" name = "" rows = "5" colls = "50" placeholder = "Type your Name here..."></textarea>
+<br><br>
+
+<label for = "Name">Your Email:</label>
+
+<br>
+<textarea id = "Email" name = "" rows = "5" colls = "50" placeholder = "Type your Email here..."></textarea>
+<br><br>
+
+ <div class="form-group">
+        <label>What are you interested in?</label>
+        <div class="options">
+          <div><input type="checkbox" name="skills" value="coding"> Coding</div>
+          <div><input type="checkbox" name="skills" value="Robotics">Robotics</div>
+          <div><input type="checkbox" name="skills" value="Science">Science</div>
+
+
+<div class="form-group">
+        <label>How did you find me?</label>
+        <div class="options">
+          <div><input type="checkbox" name="how" value="Youtube">Youtube</div>
+          <div><input type="checkbox" name="how" value="Facebook">Facebook</div>
+          <div><input type="checkbox" name="how" value="Google">Google</div>
+
+
+
+
+
+    <label for = "feedback">Any Feedback?</label>
+
+<br>
+<textarea id = "feedback" name = "" rows = "5" colls = "50" placeholder = "Type your feedback here..."></textarea>
+<br><br>
+
+
+
+
+
+    <!-- Submit Button -->
+    <div class="form-group">
+      <button type="submit">Submit Application</button>
+    </div>
+  </div>
+
+</body>
+</html>
